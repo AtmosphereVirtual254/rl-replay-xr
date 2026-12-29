@@ -24,6 +24,7 @@ Timeline ticks are goals, coloured by scoring team.
 - The arena starts as a 1.5 m table in front of you; *Pitch* switches to 1 uu = 1 cm, standing at the sideline.
 - Pinch/trigger the panel: −10 s, play, +10 s, speed, Table/Pitch, rotate 45°. Pinch-drag the timeline to scrub.
 - Pinch (or grip) anywhere else and drag to move the arena; two hands scale and rotate it.
+- No hand-tracking permission is requested: Vision Pro input is gaze + pinch (transient pointers).
 - Quest: right stick left/right scrubs.
 
 WebXR needs a secure context, so serve over HTTPS (GitHub Pages works) or `localhost`:
