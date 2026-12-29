@@ -267,7 +267,7 @@ const pointers = [0, 1].map(n => {
   const ctrl = renderer.xr.getController(n), grip = renderer.xr.getControllerGrip(n);
   scene.add(ctrl, grip);
   const hit = () => {
-    ctrl.updateMatrixWorld();
+    //ctrl.updateMatrixWorld();
     _m.identity().extractRotation(ctrl.matrixWorld);
     ray.ray.origin.setFromMatrixPosition(ctrl.matrixWorld);
     ray.ray.direction.set(0, 0, -1).applyMatrix4(_m);
